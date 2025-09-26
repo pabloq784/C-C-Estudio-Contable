@@ -1,0 +1,100 @@
+*{
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0; 
+}
+
+.navbar {
+    background-color:#232828;
+}
+
+.nav-link:hover {
+  color: #D3AF37 !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  color: #D3AF37 !important;
+}
+
+.navbar-nav{
+  font-size: 18px;
+}
+
+.nav2 .dropdown-menu {
+    font-size: 18px;
+}
+
+.dropdown-menu {
+    font-size: 18px;
+}
+
+#Hero-Section {
+    min-height: 70vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+              url("../img/accounting.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: left;
+}
+
+.link-img {
+  width: 200px;     /* todas del mismo tamaño */
+  height: 200px;    /* alto uniforme */
+  object-fit: contain; /* mantiene proporción */
+}
+
+btn-outline-warning {
+  color: #D3AF37 !important;
+}
+
+.pass{
+  color: #D3AF37 !important;
+}
+
+/* no tocar lo de arriba */
+
+
+
+
+/* galeria carousel   */
+
+.carousel-container {
+  overflow: hidden;
+  width: 100%;
+  padding: 10px;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  animation: scrollLoop 30s linear infinite;
+}
+
+.carousel-track img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #ffc107;
+}
+
+@keyframes scrollLoop {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+
+
+
+
+/* borde de vision */
+
+.custom-border {
+    border: 10px solid #D3AF37;
+    border-radius: 8px; 
+    margin: 40px;
+} 
+
+
+.nosotros-bg {
+  background-color: #232828; 
+}

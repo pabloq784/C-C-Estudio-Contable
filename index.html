@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/5f2dc40d12.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./assets/css/styles.css">   
+    <title>C&C Estudio Contable</title>
+</head>
+<body>
+    <nav class="navbar justify-content-center"> 
+    <a class="navbar-brand ms-2" href="#">
+    <img src="./assets/img/logo2.png" style="width: 260px; height: auto; ">
+    </a>
+    </nav> <!-- sticky-top para fijar la barra nav -->
+    <nav class="navbar navbar-expand-lg bg-black sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand text-white" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="#">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#">Testimonios</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Servicios
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Asesoria juridica y contable</a></li>
+            <li><a class="dropdown-item" href="#">Creacion de empresa</a></li>
+            <li><a class="dropdown-item" href="#">Declaración de renta</a></li>
+          </ul>
+        </li>
+      </ul>
+      <div class="d-flex ms-auto">
+        <a href="#login" class="btn btn-outline-light text-light me-2 pass" data-bs-toggle="modal" data-bs-target="#loginModal">Ingresar</a>    
+        <a href="#subscribe" class="btn btn-outline-light text-info pass" data-bs-toggle="modal" data-bs-target="#registerModal">Suscribirse</a> 
+      </div>
+    </div>
+  </div>
+  </nav>
+
+<!-- Modal de Inicio de Sesión -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="loginForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="loginModalLabel">Iniciar Sesión</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="loginEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginPassword" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="loginPassword" required>
+          </div>
+  <div class="text-end">
+  <a href="#" class="link-dark" data-bs-toggle="modal" data-bs-target="#resetModal" data-bs-dismiss="modal">¿Olvidaste tu contraseña?</a>
+</div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Ingresar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Registro -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="registerForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="registerModalLabel">Registro</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label for="registerName" class="form-label">Nombre</label>
+            <input type="text" class="form-control" id="registerName" required>
+          </div>
+          <div class="mb-3">
+            <label for="registerName" class="form-label">Apellido</label>
+            <input type="text" class="form-control" id="registerName" required>
+          </div>
+          <div class="mb-3">
+            <label for="registerEmail" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="registerEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="loginEmail" class="form-label">Ingresa tu Teléfono</label>
+            <input type="email" class="form-control" id="loginEmail" required>
+          </div>
+          <div class="mb-3">
+            <label for="registerPassword" class="form-label">Contraseña</label>
+            <input type="password" class="form-control" id="registerPassword" required>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-success">Suscribirse</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- Modal de Recuperar Contraseña -->
+<div class="modal fade" id="resetModal" tabindex="-1" aria-labelledby="resetModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="resetForm">
+        <div class="modal-header">
+          <h5 class="modal-title" id="resetModalLabel">Recuperar Contraseña</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p>Ingresa tu correo electrónico y te enviaremos instrucciones para restablecer tu contraseña.</p>
+          <div class="mb-3">
+            <label for="resetEmail" class="form-label">Correo electrónico</label>
+            <input type="email" class="form-control" id="resetEmail" required>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-warning">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+
+<header id="Hero-Section" class="text-light text-end py-5">
+      <div class="container me-4">
+            <div class="ms-auto col-12 col-md-5 ">
+                <h2 class="display-3 my-4 me-4">C&C Estudio Contable</h2>
+                <p class="my-5 lead me-4">
+                ¿Estas iniciando tu negocio y buscas ayuda profesional a tarifas razonables? Proveemos una consultoría inicial para resolver tus dudas y ayudarte en tu crecimiento.
+                </p>
+                <div class="mb-5 pb-5 me-4">                           
+                    <a href="scrollspyContacto" target="_blank" class="btn btn-lg btn-outline-light text-light pass">Contactanos</a>
+                </div>
+            </div>
+        </div>    
+</header>
+
+
+<div class="container my-5">
+  <div class="row align-items-center">
+
+    <!-- Columna izquierda: Imagen -->
+    <div class="col-md-6 mt-4 px-5">
+      <img src="./assets/img/puzzle.jpg" alt="Indicadores" width="600" height="600" class="img-fluid rounded">
+    </div>
+
+<!-- indicador economico -->
+
+<div class="col-md-6 px-5">
+  <div class="card border-warning shadow">
+    <div class="card-header bg-warning text-dark fw-bold">
+      📊 Indicadores Económicos (Chile)
+    </div>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item" id="uf">UF: Cargando...</li>
+      <li class="list-group-item" id="utm">UTM: Cargando...</li>
+      <li class="list-group-item" id="imacec">IMACEC: Cargando...</li>
+      <li class="list-group-item" id="dolar">Dólar observado: Cargando...</li>
+    </ul>
+    <div class="card-footer text-muted text-end" id="fecha">
+      Última actualización: --
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+<!-- Sección servicios contables y cards-->
+
+<div class="container text-center my-5">
+<h2 class="my-4">Servicios Contables</h2>
+<p class="my-5">Contabilidad para pymes, El costo ideal para cada empresa.
+Somos su mejor alternativa para cumplir sus obligaciones tributarias con el Servicio de Impuestos Internos.
+Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
+
+<div class="row justify-content-center">
+  <div class="col-md-4 d-flex align-items-stretch mb-3">
+    <div class="card border-warning w-100">
+      <div class="card-header">Contabilidad Full</div>
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Micro</h5>
+        <p class="card-text"> - Declaración de IVA</p>
+        <p class="card-text"> - Iniciación de Actividades</p>
+        <p class="card-text"> - Rendición y control de gastos</p>
+        <p class="card-text"> - Atencion vía WhatsApp</p>
+        <p class="card-text"> - Declaración mensual IVA (F29)</p>
+        <p class="card-text"> - Gestión de remuneraciones 1 trabajador</p>
+        <div class="mt-auto">
+          <button type="button" class="btn btn-outline-warning">Saber más</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4 d-flex align-items-stretch mb-3">
+    <div class="card border-warning w-100">
+      <div class="card-header">Creación de Empresa</div>
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Pequeña</h5>
+        <p class="card-text"> - Declaración de IVA</p>
+        <p class="card-text"> - Iniciación de Actividades</p>
+        <p class="card-text"> - Rendición y control de gastos</p>
+        <p class="card-text"> - Conciliación bancaria</p>
+        <p class="card-text"> - Atencion vía WhatsApp</p>
+        <p class="card-text"> - Declaración mensual IVA (F29)</p>
+        <p class="card-text"> - Gestión de remuneraciones 3 trabajador</p>
+        <div class="mt-auto">
+          <button type="button" class="btn btn-outline-warning">Saber más</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="col-md-4 d-flex align-items-stretch mb-3">
+    <div class="card border-warning w-100">
+      <div class="card-header">Declaración Renta</div>
+      <div class="card-body d-flex flex-column">
+        <h5 class="card-title">Mediana</h5>
+        <p class="card-text"> - Declaración de IVA</p>
+        <p class="card-text"> - Iniciación de Actividades</p>
+        <p class="card-text"> - Rendición y control de gastos</p>
+        <p class="card-text"> - Conciliación bancaria</p>
+        <p class="card-text"> - Atencion vía WhatsApp o video-llamada</p>
+        <p class="card-text"> - Declaración mensual IVA (F29)</p>
+        <p class="card-text"> - Gestión de remuneraciones 6 trabajador</p>
+        <div class="mt-auto">
+          <button type="button" class="btn btn-outline-warning">Saber más</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="nosotros-bg my-5">
+
+
+<h2 class="text-center">Nosotros</h2>
+<div class="nosotros-bg text-white p-2 mb-3 w-90 text-center"> 
+    <h4>Visión</h4>
+    <p>En <strong>C&C Contabilidad</strong> nos caracterizamos por brindar una atención personalizada a nuestros clientes 
+       y acompañar siempre al emprendedor y empresario desde sus inicios.
+        Nos distingue la confiabilidad de nuestros servicios, junto con darle un apoyo comercial, contable y tributario, 
+        para ayudarlo tanto en la creación de su negocio, como en
+        las distintas etapas de crecimiento y desarrollo de su empresa.</p>
+    <p>Queremos ver crecer a nuestros emprendedores, ver sus negocios convertidos en grandes empresas. Entregarles cimientos
+        sólidos desde el inicio, volver tangible y rentable una idea que probablemente partió únicamente con las ganas de
+        crecer y trabajar.</p>
+    <p>Nuestra misión es ayudar apasionadamente a las empresas jóvenes, emprendedores y pymes en crear sus empresas, ya sea
+        por la forma tradicional de constitución de sociedades o bien por el sistema de "tu empresa en un día", brindando la
+        mejor asesoría y la confianza de un equipo de profesionales comprometidos con su exito.</p>
+  </div>
+
+
+
+<div class="container my-5">
+  <h4 class="text-center mb-4">Galería</h4>
+  <div class="carousel-container">
+    <div class="carousel-track">
+      <img src="./assets/img/starb.png" alt="Imagen 1">
+      <img src="./assets/img/starb.png" alt="Imagen 2">
+      <img src="./assets/img/starb.png" alt="Imagen 3">
+      <img src="./assets/img/starb.png" alt="Imagen 4">
+      <img src="./assets/img/starb.png" alt="Imagen 5">
+      <img src="./assets/img/tim.png" alt="Imagen 6">
+      <img src="./assets/img/tim.png" alt="Imagen 7">
+      <img src="./assets/img/tim.png" alt="Imagen 8">
+      <img src="./assets/img/tim.png" alt="Imagen 9">
+      <img src="./assets/img/tim.png" alt="Imagen 10">
+
+      <!-- bucle infinito -->
+      <img src="./assets/img/starb.png" alt="Imagen 1">
+      <img src="./assets/img/starb.png" alt="Imagen 2">
+      <img src="./assets/img/starb.png" alt="Imagen 3">
+      <img src="./assets/img/starb.png" alt="Imagen 4">
+      <img src="./assets/img/starb.png" alt="Imagen 5">
+      <img src="./assets/img/tim.png" alt="Imagen 6">
+      <img src="./assets/img/tim.png" alt="Imagen 7">
+      <img src="./assets/img/tim.png" alt="Imagen 8">
+      <img src="./assets/img/tim.png" alt="Imagen 9">
+      <img src="./assets/img/tim.png" alt="Imagen 10">
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="text-center mb-4">
+  <h2>Sitios Recomendados</h2>
+</div>
+
+
+
+
+
+
+<div class="d-flex justify-content-center flex-wrap gap-5">
+
+  <!-- SII -->
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="./assets/img/sii.png" alt="SII" class="link-img">
+    <a href="https://www.sii.cl" target="_blank" class="mt-2">
+      <button type="button" class="btn btn-outline-warning">www.sii.cl</button>
+    </a>
+  </div>
+
+  <!-- Diario Oficial -->
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="./assets/img/Diario_Oficial.png" alt="Diario Oficial" class="link-img">
+    <a href="https://diariooficial.interior.gob.cl" target="_blank" class="mt-2">
+      <button type="button" class="btn btn-outline-warning">diariooficial.interior.gob.cl</button>
+    </a>
+  </div>
+
+  <!-- TGR -->
+  <div class="d-flex flex-column align-items-center text-center">
+    <img src="./assets/img/tgr.png" alt="TGR" class="link-img">
+    <a href="https://www.tgr.cl" target="_blank" class="mt-2">
+      <button type="button" class="btn btn-outline-warning">www.tgr.cl</button>
+    </a>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section id="scrollspyContacto" class="container my-5 ">
+        <h2 class="display-4 text-center my-4">Contáctanos</h2>
+        <p class="text-center my-4 d-none d-md-block lead"> Tenemos un completo equipo de contadores,
+           listos y dispuestos para ayudar a tu negocio a crecer, ahorra en costos, mejora la rentabilidad y reduce errores en los procesos contables.
+        </p>
+<div class="container my-5">
+  <div class="row"> 
+    <!-- Redes sociales -->
+    <div class="col-md-6 mt-5 text-left">
+      <h4 class="mb-4">Redes sociales</h4>
+      <div class="d-flex flex-column align-items-left gap-3">
+        <a href="https://www.linkedin.com/in/pablo-quincha/" target="_blank" class="text-decoration-none text-dark">
+          <i class="fa-brands fa-instagram fs-3 me-2" style="color: #D62976;"></i>Instagram</a> 
+      
+        <a href="https://wa.me/56967328121" target="_blank" class="text-decoration-none text-dark">
+          <i class="fa-brands fa-square-whatsapp fs-3 me-2" style="color: #35d016;"></i>WhatsApp</a> 
+      </div>
+    </div>
+       <!-- Formulario --> 
+<div class="col-md-6 mb-4">
+      <form>
+        <div class="form-group mb-4 mt-5">
+          <label class="mb-2">Nombre</label>
+          <input class="form-control" placeholder="Nombre">
+        </div>
+        <div class="form-group mb-4">
+          <label class="mb-2">Correo electrónico</label>
+          <input class="form-control" placeholder="Correo electrónico" />
+        </div>
+        <div class="form-group">
+          <label class="mb-2">Mensaje</label>
+          <textarea class="form-control" placeholder="Escribe aquí tu mensaje"></textarea>
+        </div>
+        <div class="my-3 text-center">
+          <button class="btn btn-outline-danger">Enviar</button>          
+        </div>
+      </form>
+    </div>
+ </div>
+</div>
+    </section>
+
+
+
+
+
+
+
+<footer class="bg-dark text-center text-light p-4">
+    <p class="mb-0">Copyright &copy 2025 C&C Contabilidad - Servicios y Asesoría Contable para Pymes y Emprendedores | Hecho por Bitlance StudioTech
+    </p>
+</footer>
+
+
+
+
+
+
+
+
+
+<script>
+  async function cargarIndicadores() {
+    try {
+      const response = await fetch("https://mindicador.cl/api");
+      const data = await response.json();
+
+      document.getElementById("uf").textContent =
+        `UF: $${data.uf.valor.toLocaleString("es-CL")}`;
+      document.getElementById("utm").textContent =
+        `UTM: $${data.utm.valor.toLocaleString("es-CL")}`;
+      document.getElementById("imacec").textContent =
+        `IMACEC: ${data.imacec.valor.toLocaleString("es-CL")}%`;
+      document.getElementById("dolar").textContent =
+        `Dólar observado: $${data.dolar.valor.toLocaleString("es-CL")}`;
+
+      // Fecha de actualización
+      const fecha = new Date(data.fecha);
+      document.getElementById("fecha").textContent =
+        `Última actualización: ${fecha.toLocaleDateString("es-CL")}`;
+    } catch (error) {
+      document.getElementById("uf").textContent = "UF: Error al cargar";
+      document.getElementById("utm").textContent = "UTM: Error al cargar";
+      document.getElementById("imacec").textContent = "IMACEC: Error al cargar";
+      document.getElementById("dolar").textContent = "Dólar: Error al cargar";
+      console.error("Error cargando indicadores:", error);
+    }
+  }
+
+  // Cargar al inicio
+  cargarIndicadores();
+  // Actualizar cada 1 hora automáticamente
+  setInterval(cargarIndicadores, 3600000);
+</script>
+
+
+<script>
+  document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const email = document.getElementById("loginEmail").value;
+    const password = document.getElementById("loginPassword").value;
+    alert(`Bienvenido, ${email}!`);
+    this.reset();
+    bootstrap.Modal.getInstance(document.getElementById("loginModal")).hide();
+  });
+
+  document.getElementById("registerForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const name = document.getElementById("registerName").value;
+    const email = document.getElementById("registerEmail").value;
+    alert(`Gracias por registrarte, ${name}!`);
+    this.reset();
+    bootstrap.Modal.getInstance(document.getElementById("registerModal")).hide();
+  });
+</script>
+
+<!-- Esto es para recuperar contraseña -->
+
+<script>
+  document.getElementById("resetForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const email = document.getElementById("resetEmail").value;
+    alert(`Se han enviado instrucciones a ${email}`);
+    this.reset();
+    bootstrap.Modal.getInstance(document.getElementById("resetModal")).hide();
+  });
+</script>
+
+
+</body>
+</html>
