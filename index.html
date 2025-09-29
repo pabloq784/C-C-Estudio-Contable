@@ -18,8 +18,8 @@
     <nav class="navbar navbar-expand-lg bg-black sticky-top">
   <div class="container-fluid">
     <a class="navbar-brand text-white" href="#"></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
+    <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon custom-toggler"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavDropdown">
       <ul class="navbar-nav">
@@ -62,7 +62,7 @@
         </div>
         <div class="modal-body">
           <div class="mb-3">
-            <label for="loginEmail" class="form-label">Correo electrónico</label>
+            <label for="loginEmail" class="form-label">Rut Empresa</label>
             <input type="email" class="form-control" id="loginEmail" required>
           </div>
           <div class="mb-3">
@@ -104,7 +104,7 @@
             <input type="email" class="form-control" id="registerEmail" required>
           </div>
           <div class="mb-3">
-            <label for="loginEmail" class="form-label">Ingresa tu Teléfono</label>
+            <label for="loginEmail" class="form-label">Ingresa tu Rut Empresa</label>
             <input type="email" class="form-control" id="loginEmail" required>
           </div>
           <div class="mb-3">
@@ -144,8 +144,6 @@
   </div>
 </div>
 
-
-
 <header id="Hero-Section" class="text-light text-end py-5">
       <div class="container me-4">
             <div class="ms-auto col-12 col-md-5 ">
@@ -160,109 +158,107 @@
         </div>    
 </header>
 
+<div class="indicador">
+  <div class="container my-5">
+    <div class="row align-items-center">
+      <!-- Columna izquierda: Imagen -->
+      <div class="col-md-6 mt-4 px-5">
+        <img src="./assets/img/puzzle.jpg" alt="Indicadores" width="600" height="600" class="img-fluid rounded shadow">
+      </div>
 
-<div class="container my-5">
-  <div class="row align-items-center">
+      <!-- indicador economico -->
 
-    <!-- Columna izquierda: Imagen -->
-    <div class="col-md-6 mt-4 px-5">
-      <img src="./assets/img/puzzle.jpg" alt="Indicadores" width="600" height="600" class="img-fluid rounded">
-    </div>
-
-<!-- indicador economico -->
-
-<div class="col-md-6 px-5">
-  <div class="card border-warning shadow">
-    <div class="card-header bg-warning text-dark fw-bold">
-      📊 Indicadores Económicos (Chile)
-    </div>
-    <ul class="list-group list-group-flush">
-      <li class="list-group-item" id="uf">UF: Cargando...</li>
-      <li class="list-group-item" id="utm">UTM: Cargando...</li>
-      <li class="list-group-item" id="imacec">IMACEC: Cargando...</li>
-      <li class="list-group-item" id="dolar">Dólar observado: Cargando...</li>
-    </ul>
-    <div class="card-footer text-muted text-end" id="fecha">
-      Última actualización: --
+      <div class="col-md-6 px-5">
+        <div class="card border-dark shadow">
+          <div class="card-header bg-dark text-eco  fw-bold">
+            📊 Indicadores Económicos (Chile)
+          </div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item" id="uf">UF: Cargando...</li>
+            <li class="list-group-item" id="utm">UTM: Cargando...</li>
+            <li class="list-group-item" id="imacec">IMACEC: Cargando...</li>
+            <li class="list-group-item" id="dolar">Dólar observado: Cargando...</li>
+          </ul>
+          <div class="card-footer text-muted text-end" id="fecha">
+            Última actualización: --
+          </div>
+        </div>
+      </div>
     </div>
   </div>
-</div>
-</div>
 </div>
 
 
 <!-- Sección servicios contables y cards-->
-
-<div class="container text-center my-5">
-<h2 class="my-4">Servicios Contables</h2>
-<p class="my-5">Contabilidad para pymes, El costo ideal para cada empresa.
-Somos su mejor alternativa para cumplir sus obligaciones tributarias con el Servicio de Impuestos Internos.
-Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
-
-<div class="row justify-content-center">
-  <div class="col-md-4 d-flex align-items-stretch mb-3">
-    <div class="card border-warning w-100">
-      <div class="card-header">Contabilidad Full</div>
-      <div class="card-body d-flex flex-column">
-        <h5 class="card-title">Micro</h5>
-        <p class="card-text"> - Declaración de IVA</p>
-        <p class="card-text"> - Iniciación de Actividades</p>
-        <p class="card-text"> - Rendición y control de gastos</p>
-        <p class="card-text"> - Atencion vía WhatsApp</p>
-        <p class="card-text"> - Declaración mensual IVA (F29)</p>
-        <p class="card-text"> - Gestión de remuneraciones 1 trabajador</p>
-        <div class="mt-auto">
-          <button type="button" class="btn btn-outline-warning">Saber más</button>
+<div class="servicios">
+<div class="container lead text-center my-5">
+  <h2 class="my-4">Servicios Contables</h2>
+  <p class="my-5">Contabilidad para pymes, El costo ideal para cada empresa.
+    Somos su mejor alternativa para cumplir sus obligaciones tributarias con el Servicio de Impuestos Internos.
+    Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
+  <div class="row justify-content-center">
+    <div class="col-md-4 d-flex align-items-stretch mb-3">
+      <div class="card  w-100">
+        <div class="card-header">Contabilidad Full</div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Micro</h5>
+          <p class="card-text"> - Declaración de IVA</p>
+          <p class="card-text"> - Iniciación de Actividades</p>
+          <p class="card-text"> - Rendición y control de gastos</p>
+          <p class="card-text"> - Atencion vía WhatsApp</p>
+          <p class="card-text"> - Declaración mensual IVA (F29)</p>
+          <p class="card-text"> - Gestión de remuneraciones 1 trabajador</p>
+          <div class="mt-auto">
+            <button type="button" class="btn btn-outline-warning">Saber más</button>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-  <div class="col-md-4 d-flex align-items-stretch mb-3">
-    <div class="card border-warning w-100">
-      <div class="card-header">Creación de Empresa</div>
-      <div class="card-body d-flex flex-column">
-        <h5 class="card-title">Pequeña</h5>
-        <p class="card-text"> - Declaración de IVA</p>
-        <p class="card-text"> - Iniciación de Actividades</p>
-        <p class="card-text"> - Rendición y control de gastos</p>
-        <p class="card-text"> - Conciliación bancaria</p>
-        <p class="card-text"> - Atencion vía WhatsApp</p>
-        <p class="card-text"> - Declaración mensual IVA (F29)</p>
-        <p class="card-text"> - Gestión de remuneraciones 3 trabajador</p>
-        <div class="mt-auto">
-          <button type="button" class="btn btn-outline-warning">Saber más</button>
+    <div class="col-md-4 d-flex align-items-stretch mb-3">
+      <div class="card  w-100">
+        <div class="card-header">Creación de Empresa</div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Pequeña</h5>
+          <p class="card-text"> - Declaración de IVA</p>
+          <p class="card-text"> - Iniciación de Actividades</p>
+          <p class="card-text"> - Rendición y control de gastos</p>
+          <p class="card-text"> - Conciliación bancaria</p>
+          <p class="card-text"> - Atencion vía WhatsApp</p>
+          <p class="card-text"> - Declaración mensual IVA (F29)</p>
+          <p class="card-text"> - Gestión de remuneraciones 3 trabajador</p>
+          <div class="mt-auto">
+            <button type="button" class="btn btn-outline-warning">Saber más</button>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-  <div class="col-md-4 d-flex align-items-stretch mb-3">
-    <div class="card border-warning w-100">
-      <div class="card-header">Declaración Renta</div>
-      <div class="card-body d-flex flex-column">
-        <h5 class="card-title">Mediana</h5>
-        <p class="card-text"> - Declaración de IVA</p>
-        <p class="card-text"> - Iniciación de Actividades</p>
-        <p class="card-text"> - Rendición y control de gastos</p>
-        <p class="card-text"> - Conciliación bancaria</p>
-        <p class="card-text"> - Atencion vía WhatsApp o video-llamada</p>
-        <p class="card-text"> - Declaración mensual IVA (F29)</p>
-        <p class="card-text"> - Gestión de remuneraciones 6 trabajador</p>
-        <div class="mt-auto">
-          <button type="button" class="btn btn-outline-warning">Saber más</button>
+    <div class="col-md-4 d-flex align-items-stretch mb-3">
+      <div class="card  w-100">
+        <div class="card-header">Declaración Renta</div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Mediana</h5>
+          <p class="card-text"> - Declaración de IVA</p>
+          <p class="card-text"> - Iniciación de Actividades</p>
+          <p class="card-text"> - Rendición y control de gastos</p>
+          <p class="card-text"> - Conciliación bancaria</p>
+          <p class="card-text"> - Atencion vía WhatsApp o video-llamada</p>
+          <p class="card-text"> - Declaración mensual IVA (F29)</p>
+          <p class="card-text"> - Gestión de remuneraciones 6 trabajador</p>
+          <div class="mt-auto">
+            <button type="button" class="btn btn-outline-warning">Saber más</button>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </div>
+</div>
 
 
-
-<div class="nosotros-bg my-5">
-
-
+<div class="nosotros">
 <h2 class="text-center">Nosotros</h2>
-<div class="nosotros-bg text-white p-2 mb-3 w-90 text-center"> 
-    <h4>Visión</h4>
+<div class="my-3 nosotros-bg text-center lead text-white p-2 mb-3 texto-limitado"> 
+    <h4 class="pb-5">Visión</h4>
     <p>En <strong>C&C Contabilidad</strong> nos caracterizamos por brindar una atención personalizada a nuestros clientes 
        y acompañar siempre al emprendedor y empresario desde sus inicios.
         Nos distingue la confiabilidad de nuestros servicios, junto con darle un apoyo comercial, contable y tributario, 
@@ -275,7 +271,6 @@ Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
         por la forma tradicional de constitución de sociedades o bien por el sistema de "tu empresa en un día", brindando la
         mejor asesoría y la confianza de un equipo de profesionales comprometidos con su exito.</p>
   </div>
-
 
 
 <div class="container my-5">
@@ -292,7 +287,6 @@ Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
       <img src="./assets/img/tim.png" alt="Imagen 8">
       <img src="./assets/img/tim.png" alt="Imagen 9">
       <img src="./assets/img/tim.png" alt="Imagen 10">
-
       <!-- bucle infinito -->
       <img src="./assets/img/starb.png" alt="Imagen 1">
       <img src="./assets/img/starb.png" alt="Imagen 2">
@@ -307,7 +301,37 @@ Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
     </div>
   </div>
 </div>
+</div>
 
+
+
+<div class="sitios">
+  <div class="text-center mb-4">
+    <h2>Sitios Recomendados</h2>
+  </div>
+  <div class="d-flex justify-content-evenly flex-wrap">
+    <!-- SII -->
+    <div class="d-flex flex-column align-items-center text-center">
+      <img src="./assets/img/sii.png" alt="SII" class="link-img">
+      <a href="https://www.sii.cl" target="_blank" class="mt-2">
+        <button type="button" class="btn btn-dark">www.sii.cl</button>
+      </a>
+    </div>
+    <!-- Diario Oficial -->
+    <div class="d-flex flex-column align-items-center text-center">
+      <img src="./assets/img/Diario_Oficial.png" alt="Diario Oficial" class="link-img">
+      <a href="https://diariooficial.interior.gob.cl" target="_blank" class="mt-2">
+        <button type="button" class="btn btn-dark">diariooficial.interior.gob.cl</button>
+      </a>
+    </div>
+    <!-- TGR -->
+    <div class="d-flex flex-column align-items-center text-center">
+      <img src="./assets/img/tgr_preview.png" alt="TGR" class="link-img">
+      <a href="https://www.tgr.cl" target="_blank" class="mt-2">
+        <button type="button" class="btn btn-dark">www.tgr.cl</button>
+      </a>
+    </div>
+  </div>
 </div>
 
 
@@ -327,107 +351,55 @@ Rápida Asesoría, seguridad y transparencia en C&C Estudio Contable.</p>
 
 
 
-<div class="text-center mb-4">
-  <h2>Sitios Recomendados</h2>
-</div>
 
 
 
 
 
-
-<div class="d-flex justify-content-center flex-wrap gap-5">
-
-  <!-- SII -->
-  <div class="d-flex flex-column align-items-center text-center">
-    <img src="./assets/img/sii.png" alt="SII" class="link-img">
-    <a href="https://www.sii.cl" target="_blank" class="mt-2">
-      <button type="button" class="btn btn-outline-warning">www.sii.cl</button>
-    </a>
-  </div>
-
-  <!-- Diario Oficial -->
-  <div class="d-flex flex-column align-items-center text-center">
-    <img src="./assets/img/Diario_Oficial.png" alt="Diario Oficial" class="link-img">
-    <a href="https://diariooficial.interior.gob.cl" target="_blank" class="mt-2">
-      <button type="button" class="btn btn-outline-warning">diariooficial.interior.gob.cl</button>
-    </a>
-  </div>
-
-  <!-- TGR -->
-  <div class="d-flex flex-column align-items-center text-center">
-    <img src="./assets/img/tgr.png" alt="TGR" class="link-img">
-    <a href="https://www.tgr.cl" target="_blank" class="mt-2">
-      <button type="button" class="btn btn-outline-warning">www.tgr.cl</button>
-    </a>
-  </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <section id="scrollspyContacto" class="container my-5 ">
-        <h2 class="display-4 text-center my-4">Contáctanos</h2>
-        <p class="text-center my-4 d-none d-md-block lead"> Tenemos un completo equipo de contadores,
-           listos y dispuestos para ayudar a tu negocio a crecer, ahorra en costos, mejora la rentabilidad y reduce errores en los procesos contables.
-        </p>
-<div class="container my-5">
-  <div class="row"> 
-    <!-- Redes sociales -->
-    <div class="col-md-6 mt-5 text-left">
-      <h4 class="mb-4">Redes sociales</h4>
-      <div class="d-flex flex-column align-items-left gap-3">
-        <a href="https://www.linkedin.com/in/pablo-quincha/" target="_blank" class="text-decoration-none text-dark">
-          <i class="fa-brands fa-instagram fs-3 me-2" style="color: #D62976;"></i>Instagram</a> 
-      
-        <a href="https://wa.me/56967328121" target="_blank" class="text-decoration-none text-dark">
-          <i class="fa-brands fa-square-whatsapp fs-3 me-2" style="color: #35d016;"></i>WhatsApp</a> 
+<div class="formulario">
+    <section id="scrollspyContacto" class="container my-5">
+      <h2 class="display-4 text-center my-4">Contáctanos</h2>
+      <p class="text-center my-4 d-none d-md-block lead"> Tenemos un completo equipo de contadores,
+        listos y dispuestos para ayudar a tu negocio a crecer, ahorra en costos, mejora la rentabilidad y reduce errores en
+        los procesos contables.
+      </p>
+      <div class="container my-5">
+        <div class="row">
+          <!-- Redes sociales -->
+          <div class="col-md-6 mt-5 text-left">
+            <h4 class="mb-4">Redes sociales</h4>
+            <div class="d-flex flex-column align-items-left gap-3">
+              <a href="https://www.linkedin.com/in/pablo-quincha/" target="_blank" class="text-decoration-none text-dark">
+                <i class="fa-brands fa-instagram fs-3 me-2" style="color: #D62976;"></i>Instagram</a>
+    
+              <a href="https://wa.me/56967328121" target="_blank" class="text-decoration-none text-dark">
+                <i class="fa-brands fa-square-whatsapp fs-3 me-2" style="color: #35d016;"></i>WhatsApp</a>
+            </div>
+          </div>
+          <!-- Formulario -->
+          <div class="col-md-6 mb-4">
+            <form>
+              <div class="form-group mb-4 mt-5">
+                <label class="mb-2">Nombre</label>
+                <input class="form-control" placeholder="Nombre">
+              </div>
+              <div class="form-group mb-4">
+                <label class="mb-2">Correo electrónico</label>
+                <input class="form-control" placeholder="Correo electrónico" />
+              </div>
+              <div class="form-group">
+                <label class="mb-2">Mensaje</label>
+                <textarea class="form-control" placeholder="Escribe aquí tu mensaje"></textarea>
+              </div>
+              <div class="my-3 text-center">
+                <button class="btn btn-dark w-100 py-md-2">Enviar</button>
+              </div>
+            </form>
+          </div>
+        </div>
       </div>
-    </div>
-       <!-- Formulario --> 
-<div class="col-md-6 mb-4">
-      <form>
-        <div class="form-group mb-4 mt-5">
-          <label class="mb-2">Nombre</label>
-          <input class="form-control" placeholder="Nombre">
-        </div>
-        <div class="form-group mb-4">
-          <label class="mb-2">Correo electrónico</label>
-          <input class="form-control" placeholder="Correo electrónico" />
-        </div>
-        <div class="form-group">
-          <label class="mb-2">Mensaje</label>
-          <textarea class="form-control" placeholder="Escribe aquí tu mensaje"></textarea>
-        </div>
-        <div class="my-3 text-center">
-          <button class="btn btn-outline-danger">Enviar</button>          
-        </div>
-      </form>
-    </div>
- </div>
-</div>
     </section>
-
+</div>
 
 
 

@@ -1,7 +1,7 @@
 *{
    box-sizing: border-box;
    margin: 0;
-   padding: 0; 
+   padding: 0;   
 }
 
 .navbar {
@@ -28,6 +28,16 @@
     font-size: 18px;
 }
 
+.custom-toggler {
+ 
+  border-color: #D3AF37 !important;   
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+
 #Hero-Section {
     min-height: 70vh;
     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
@@ -51,12 +61,44 @@ btn-outline-warning {
   color: #D3AF37 !important;
 }
 
+.indicador {
+  background-color: #ddd0c8;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.text-eco {
+  color: #D3AF37 !important;
+}
+
+
+.border-serv {
+  color: #D3AF37 !important;
+}
+
+
+.texto-limitado {
+  max-width: 90rem; /* o el valor que prefieras */
+  margin: 0 auto;
+}
+
+
+
+
+
+
+
 /* no tocar lo de arriba */
 
 
 
 
 /* galeria carousel   */
+.servicios {
+  background-color: #ddd0c8;
+  padding-top: 5px;
+  padding-bottom: 10px;
+}
 
 .carousel-container {
   overflow: hidden;
@@ -86,6 +128,7 @@ btn-outline-warning {
 
 
 
+
 /* borde de vision */
 
 .custom-border {
@@ -93,8 +136,19 @@ btn-outline-warning {
     border-radius: 8px; 
     margin: 40px;
 } 
-
-
-.nosotros-bg {
+.nosotros {
   background-color: #232828; 
+  padding-top: 5px;
+  padding-bottom: 20px;
+}
+.sitios {
+   background-color: #ddd0c8;
+   padding-top: 40px;
+   padding-bottom: 50px;
+}
+
+.formulario {
+  background-color: #ddd0c8;
+   padding-top: 5px;
+  padding-bottom: 10px;
 }
