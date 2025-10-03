@@ -2,6 +2,11 @@
    box-sizing: border-box;
    margin: 0;
    padding: 0;   
+   
+}
+
+body, html {
+  scroll-behavior: smooth;
 }
 
 .navbar {
@@ -101,7 +106,7 @@ btn-outline-warning {
 }
 
 .carousel-container {
-  overflow: hidden;
+  overflow: hidden; 
   width: 100%;
   padding: 10px;
 }

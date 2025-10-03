@@ -37,7 +37,7 @@
             Servicios
           </a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Asesoria juridica y contable</a></li>
+            <li><a class="dropdown-item" href="#">Asesoria contable</a></li>
             <li><a class="dropdown-item" href="#">Creacion de empresa</a></li>
             <li><a class="dropdown-item" href="#">Declaración de renta</a></li>
           </ul>
@@ -152,7 +152,7 @@
                 ¿Estas iniciando tu negocio y buscas ayuda profesional a tarifas razonables? Proveemos una consultoría inicial para resolver tus dudas y ayudarte en tu crecimiento.
                 </p>
                 <div class="mb-5 pb-5 me-4">                           
-                    <a href="scrollspyContacto" target="_blank" class="btn btn-lg btn-outline-light text-light pass">Contactanos</a>
+                    <a href="#scrollspyContacto" class="btn btn-lg btn-outline-light text-light pass">Contactanos</a>
                 </div>
             </div>
         </div>    
@@ -337,25 +337,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="formulario">
     <section id="scrollspyContacto" class="container my-5">
       <h2 class="display-4 text-center my-4">Contáctanos</h2>
@@ -413,9 +394,22 @@
 
 
 
+<!--  script que no funciona en scroll suave contactanos -->
 
-
-
+<script>
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const destino = document.querySelector(this.getAttribute('href'));
+      if (destino) {
+        e.preventDefault();
+        destino.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+</script> 
 
 
 
@@ -447,7 +441,7 @@
     }
   }
 
-  // Cargar al inicio
+  // Cargar al inicio Indicadores
   cargarIndicadores();
   // Actualizar cada 1 hora automáticamente
   setInterval(cargarIndicadores, 3600000);
@@ -485,6 +479,26 @@
     bootstrap.Modal.getInstance(document.getElementById("resetModal")).hide();
   });
 </script>
+
+
+<!-- Esto es para el menu hambuerguesa se recoja al hacer scroll-->
+<script>
+  window.addEventListener('scroll', function () {
+    const navbarCollapse = document.querySelector('.navbar-collapse');
+    const isOpen = navbarCollapse.classList.contains('show');
+
+    if (isOpen) {
+      const bsCollapse = new bootstrap.Collapse(navbarCollapse, {
+        toggle: true
+      });
+      bsCollapse.hide();
+    }
+  });
+</script>
+
+
+
+
 
 
 </body>
